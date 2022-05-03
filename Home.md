@@ -5,7 +5,7 @@ This wiki contains material to accompany the standard billing information update
 Example XML for new `Statement` resource:
 
 
-```
+```XML
 <entry xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:41226291-31dc-527b-a5e1-4fbd395b7f88</id>
     <link rel="self" href="https://utilityapi.com/RetailCustomer/111111/Customer/222222/CustomerAccount/333333/Statement/444444" type="cust-entry/Statement"/>
